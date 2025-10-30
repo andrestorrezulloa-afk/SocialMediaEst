@@ -121,7 +121,7 @@ namespace SocialMedia.Core.Services
             if (string.IsNullOrWhiteSpace(text)) return false;
 
             foreach (var word in ForbiddensWords)
-            { 
+            {
                 if (text.Contains(word, StringComparison.OrdinalIgnoreCase))
                     return true;
             }
